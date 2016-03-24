@@ -1,5 +1,3 @@
-#Room Files
-
 Room files are used to load/store the world in Lua-MUD. These files are simply lua files that initialize room objects. If a player modifies a room in-game, the changes will be reflected in the room files when the server is saved. Room files have the following general structure
 
 ````Lua
