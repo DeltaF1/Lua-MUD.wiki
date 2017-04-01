@@ -1,4 +1,4 @@
-Helpfiles are stored in `/helpfiles`, and are in plaintext format. The first line must be the name of the verb in question, then each subsequent line represents the text to be displayed via the [[help]] command.
+Helpfiles are stored in `/helpfiles`, and are in plaintext format. The first line must be the name of the verb in question, then each subsequent line represents the text to be displayed via the help command.
 
 ## Format
 
