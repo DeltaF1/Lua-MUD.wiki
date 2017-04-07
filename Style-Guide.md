@@ -1,4 +1,4 @@
-This document serves as a style guide for the lua code in this project. Inconsistencies should be modified to fit this style guide unless there exists historical precedent for that convention.
+This document serves as a style guide for the lua code in this project. Inconsistencies should be modified to fit this style guide unless there exists historical precedent for that convention. For any cases not covered by this guide, always tend towards internal consistency. If the proper style for that situation is still unclear, refer to the [Lua style guide](http://lua-users.org/wiki/LuaStyleGuide).
 
 ## Indentation
 Indentation should be tabbed.
