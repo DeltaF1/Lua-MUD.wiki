@@ -5,7 +5,7 @@ Indentation should be tabbed.
 
 ## Comments
 One line comments should be of the form
-    -- comment
+````lua -- comment````
 
 Multiline comments should be of the form
 ````lua
