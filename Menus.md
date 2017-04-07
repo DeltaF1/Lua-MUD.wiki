@@ -1,6 +1,6 @@
 Menus are mini states designed to serve a specific purpose, with a limited range of inputs. The prompt and accepted inputs are defined in the menu object. The player's `setMenu` method takes in an unpacked menu table and creates a `menu` function to be called by the menu [[handler|Handlers]].
 
-##Format
+## Format
 ````lua
 menu = {
     "prompt",
