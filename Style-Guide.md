@@ -3,6 +3,17 @@ This document serves as a style guide for the lua code in this project. Inconsis
 ## Indentation
 Indentation should be tabbed.
 
+## Comments
+One line comments should be of the form
+    -- comment
+
+Multiline comments should be of the form
+````lua
+--[[
+comments go here
+]]--
+````
+
 ## If statements
 If statements should contain all conditions on one line, unless doing so would decrease readiblity. This is up to the discretion of the coder. In general the following format should be used.
 ````lua
@@ -14,13 +25,13 @@ end
 ## Tables
 Tables should be written on multiple lines, unless they represent an array. Key-value pairs should be in the following format
 ````lua
---Table
+-- Table
 t = {
     key1 = value1,
     key2 = value2
 }
 
---Array
+-- Array
 a = {item1, "item2", 3}
 ````
 
